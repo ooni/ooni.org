@@ -18,9 +18,7 @@ But in light of the [funding crisis](https://www.techpolicy.press/the-us-just-lo
 
 **[Donate to OONI](https://ooni.org/donate)** to support the future of global, crowdsourced censorship measurement and help ensure that OONI data is preserved for future generations. If you'd like to make a bigger impact, consider [becoming an OONI supporter](https://ooni.org/about/supporters/).
 
-{{<table-of-contents>}}
-
-#### Internet censorship has gone global
+### Internet censorship has gone global
 
 Internet censorship is no longer limited to authoritarian regimes. Today, almost every country has both the technical and legal means to restrict access to the internet, and most use them. 
 
@@ -28,11 +26,11 @@ Europe is no exception. This year, Italy started [blocking](https://ooni.org/pos
 
 [OONI data](https://ooni.org/data) shows a clear pattern: as politics change, so does internet censorship. Amid the [global rise of authoritarianism](https://v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf), more and more governments are using internet censorship as a tool to hold on to power. Documenting this, country by country and year by year, is what OONI was built to do.
 
-#### OONI: Free tools and open data for censorship research and advocacy
+### OONI: Free tools and open data for censorship research and advocacy
 
 Every day, thousands of people in around 180 countries run our free software, [OONI Probe](https://ooni.org/install/), to measure internet censorship, and we publish their results as [open data](https://ooni.org/data/) in real time. This data has supported more than [80 research reports](https://ooni.org/reports/), the global [#KeepItOn campaign](https://www.accessnow.org/campaign/keepiton/) against internet shutdowns, and even litigation. Last year, OONI data was used as evidence in a [public interest petition](https://blog.bake.co.ke/wp-content/uploads/2025/05/HCCHRPET.276.2025-ICJ-v-CA-Internet-Shutdown-Case.pdf) at the High Court of Kenya challenging internet shutdowns and the blocking of Telegram.
 
-#### Challenges: Funding crisis and increased load on our infrastructure
+### Challenges: Funding crisis and increased load on our infrastructure
 
 Despite our best efforts to [diversify our funding](https://ooni.org/about/supporters/), U.S. government funding made up a significant portion of our annual budget for years, and the [2025 cuts](https://www.techpolicy.press/the-us-just-logged-off-from-internet-freedom/) left us vulnerable. Today, we barely have enough budget to keep our small team going until the end of 2027.
 
@@ -46,7 +44,7 @@ Meanwhile, demand for [OONI data](https://ooni.org/data) has surged. Users and b
 
 As censorship spreads, the need for OONI data grows, but our ability to keep collecting it, and to keep it available, is shrinking.
 
-#### OONI: An irreplaceable record of internet censorship
+### OONI: An irreplaceable record of internet censorship
 
 If ever lost, [OONI data](https://ooni.org/data) can never be captured again. 
 
